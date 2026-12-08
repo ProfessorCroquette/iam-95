@@ -159,7 +159,7 @@ The restored song is selected but **not** started automatically.
 
 ## Known limitations
 
-- **Scanning is slow for big libraries.** Each file is read whole just to get its tags.
+- **Scanning is slow for big libraries.** Each file is read whole just to get its tags. This is intentional, for a Windows 95 experience.
 - The playback position is not saved, only the song.
 - The development app and the installed app keep **separate** saved data.
 - A song whose file was moved or deleted shows an error when played.
