@@ -24,7 +24,13 @@ grey chrome, a glowing CRT display with scanlines, and six colour themes. It is 
 
 ---
 
-!(static/Screenshot 2026-11-22 235020.png)
+## Screenshots
+
+| | |
+|---|---|
+| [![Screenshot 1](static/Screenshot%202026-11-22%20235020.png)](static/Screenshot%202026-11-22%20235020.png) | [![Screenshot 2](static/Screenshot%202026-11-22%20235038.png)](static/Screenshot%202026-11-22%20235038.png) |
+| [![Screenshot 3](static/Screenshot%202026-11-22%20235046.png)](static/Screenshot%202026-11-22%20235046.png) | [![Screenshot 4](static/Screenshot%202026-11-22%20235057.png)](static/Screenshot%202026-11-22%20235057.png) |
+| [![Screenshot 5](static/Screenshot%202026-11-22%20235108.png)](static/Screenshot%202026-11-22%20235108.png) | [![Screenshot 6](static/Screenshot%202026-11-22%20235117.png)](static/Screenshot%202026-11-22%20235117.png) |
 
 ## Features
 
